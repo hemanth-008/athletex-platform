@@ -18,9 +18,8 @@ Since this project relies heavily on Supabase for Auth, DB, and Realtime:
 
 1. Copy `.env.example` to `.env` and fill in your Supabase details.
 2. Run the SQL schema from `supabase/schema.sql` in your Supabase dashboard.
-3. (Optional) Create dummy users in Supabase Auth, then run the queries in `supabase/seed.ts` to populate test data.
-4. Run `npm install` to install dependencies.
-5. Run `npm run dev` to start the application.
+3. Run `npm install` to install dependencies.
+4. Run `npm run dev` to start the application.
 
 ## Vercel Deployment
 Simply connect your GitHub repository to Vercel. Ensure you add all the `.env` variables to your Vercel project settings before deploying.

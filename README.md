@@ -2,7 +2,7 @@
 
 A two-sided sports talent discovery and community platform linking grassroots athletes with scouts worldwide.
 
-## Features
+## Features 
 - **Profiles:** Custom profiles for athletes, scouts, and organisers with skill charts and badges.
 - **Feed:** Real-time achievement feed with points and difficulty multipliers.
 - **Discover:** Deep filtering capability for scouts to find talent by stats, streaks, and location.
